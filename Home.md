@@ -1,6 +1,6 @@
 Welcome to the SkillTree V2 wiki!
 
-SkillTree was created by teachers for teachers and students to enjoy FOR FREE!!
+SkillTree was created for teachers and students to enjoy FOR FREE!!
 
 Our goal is to improve the learning process in schools. We aim to support teachers even better in providing engaging programs.
 
